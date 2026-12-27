@@ -2,6 +2,17 @@
 name: agent-reliability
 description: 让 AI Agent 不用人盯着也能可靠干活的工作架构：合同、运行时、记忆、循环、任务图、失败打回、恢复对账、独立验收、人的决策点、经测试的改进、最小完整系统，共 11 条。每条给出可执行口径、检查清单与常见失败形态。适用于搭建或改造任何 Agent 工作流（编程、运维、内容、数据处理等），也适用于审计现有 Agent 流程缺什么。触发词：Agent 可靠性、让 Agent 独立干活、Agent 工作流、任务合同、恢复对账、验收设计、Agent 架构审计。
 version: 1.0.0
+display_name: Agent 可靠性架构
+display_name_en: "Agent Reliability"
+description_zh: "让 AI Agent 不用人盯着也能可靠干活的工作架构：合同、运行时、记忆、循环、任务图、失败打回、恢复对账、独立验收、人的决策点、经测试的改进、最小完整系统，共 11 条，每条给出可执行口径、检查清单与常见失败形态。适用于搭建、改造或审计任何 Agent 工作流（编程、运维、内容、数据处理等）。"
+description_en: "A working architecture for making AI agents reliable without constant supervision: contracts, harness, memory, loops, task graphs, failure rejection, recovery reconciliation, independent verification, human decision points, tested improvement, and the minimal complete system. Eleven practices, each with executable rules, checklists, and common failure shapes, for building, reworking, or auditing any agent workflow."
+examples_zh:
+  - "帮我审计一下我这个 Agent 工作流，看看可靠性上缺什么"
+  - "我要让一个 Agent 独立跑完这批任务，先帮我把合同和验收定下来"
+examples_en:
+  - "Audit my agent workflow and tell me what reliability pieces are missing"
+  - "Design the contract and verification for an agent that runs this job unattended"
+category: developer
 ---
 
 # Agent 可靠性架构（Agent Reliability）
